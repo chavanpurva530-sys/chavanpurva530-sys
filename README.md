@@ -1,32 +1,65 @@
-# 👋 Hi, I'm Purva Chavan
+<h1 align="center">Hi 👋, I'm Purva Chavan</h1>
 
-🎓 Computer Science Student  
-💻 Aspiring Software Developer  
-🌱 Currently Learning Java  
+<h3 align="center">Computer Science Student | Aspiring Java Full Stack Developer</h3>
 
-## 🚀 About Me
-- I'm a Computer Science student.
-- Interested in Software Development.
-- Learning new technologies and improving my coding skills.
-- Love creating new projects and exploring technology.
+<p align="center">
+  Passionate about coding, problem solving, and building real-world applications.
+</p>
 
-## 🛠️ Skills & Technologies
-![HTML](https://img.shields.io/badge/HTML-orange?style=for-the-badge&logo=html5)
-![Java](https://img.shields.io/badge/Java-red?style=for-the-badge&logo=java)
-![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)
+---
 
-## 📊 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=chavanpurva530-sys&show_icons=true&theme=tokyonight)
+## 👩‍💻 About Me
 
-## 🔥 GitHub Streak
-![Streak](https://streak-stats.demolab.com?user=chavanpurva530-sys&theme=tokyonight)
+- 🎓 Computer Science Student
+- 🌱 Currently Learning Java Full Stack Development & DSA
+- 💡 Interested in Software Engineering and Web Development
+- 🚀 Focused on improving coding and problem-solving skills
+- 🎯 Goal: Become a skilled Software Developer
 
-## 📈 Contribution Graph
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=chavanpurva530-sys&theme=tokyo-night)
+---
 
-## 🌟 Goals
-- Become a skilled Software Developer
-- Build amazing projects
-- Keep learning and growing
+## 🛠️ Technical Skills
 
-✨ Thanks for visiting my profile!
+### Programming Languages
+- Java
+- HTML
+- CSS
+
+### Tools & Technologies
+- Git
+- GitHub
+- VS Code
+
+### Currently Learning
+- Java Full Stack Development
+- Data Structures & Algorithms (DSA)
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=chavanpurva530-sys&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=chavanpurva530-sys&layout=compact&theme=tokyonight)
+
+---
+
+## 🎯 Career Goals
+
+- Build scalable and user-friendly applications
+- Strengthen problem-solving skills through DSA
+- Develop practical Full Stack projects
+- Grow as a Software Engineer
+
+---
+
+## 🤝 Connect With Me
+
+- LinkedIn: Add your LinkedIn profile link here
+- GitHub: https://github.com/chavanpurva530-sys
+
+---
+
+<p align="center">
+  ⭐ Thank you for visiting my profile!
+</p>
