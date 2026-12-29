@@ -12,18 +12,16 @@
 
 - 🎓 Computer Science Student
 - 🌱 Currently Learning Java Full Stack Development & DSA
-- 💡 Interested in Software Engineering and Web Development
+- 💡 Interested in Software Engineering
 - 🚀 Focused on improving coding and problem-solving skills
-- 🎯 Goal: Become a skilled Software Developer
+- 🎯 Goal: Become a Skilled Software Developer
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
+### Programming Language
 - Java
-- HTML
-- CSS
 
 ### Tools & Technologies
 - Git
@@ -55,8 +53,9 @@
 
 ## 🤝 Connect With Me
 
-- LinkedIn: Add your LinkedIn profile link here
-- GitHub: https://github.com/chavanpurva530-sys
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/purva-chavan-8b8547457/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/chavanpurva530-sys)
 
 ---
 
